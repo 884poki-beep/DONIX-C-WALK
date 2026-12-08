@@ -47,6 +47,8 @@ GitHubから直接配布するAPKのため、Androidでは提供元不明のア�
 
 開発元：dongurikobo / poki
 
+**UI/UXデザイン：mochi** — [@mochimusicpop](https://x.com/mochimusicpop)
+
 - [X (@pokiposty)](https://x.com/pokiposty)
 - [不具合報告・機能要望](https://github.com/884poki-beep/DONIX-C-WALK/issues)
 
