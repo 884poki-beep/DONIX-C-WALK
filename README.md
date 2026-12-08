@@ -33,6 +33,23 @@
 
 Android 8.0以上対応。
 
+
+## プライバシーと安全性
+
+- [プライバシーについて](PRIVACY.md)
+- [使用するAndroid権限](PERMISSIONS.md)
+- [セキュリティ報告](SECURITY.md)
+- [更新履歴](CHANGELOG.md)
+
+GitHubから直接配布するAPKのため、Androidでは提供元不明のアプリに関する確認が表示される場合があります。公式リリースから取得し、警告内容を確認してください。安全性を保証するものではありません。インストール後は提供元のインストール許可を解除できます。
+
+## 開発・サポート
+
+開発元：dongurikobo / poki
+
+- [X (@pokiposty)](https://x.com/pokiposty)
+- [不具合報告・機能要望](https://github.com/884poki-beep/DONIX-C-WALK/issues)
+
 Developed by **dongurikobo**
 
 <details>
