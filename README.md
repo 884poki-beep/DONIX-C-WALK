@@ -1,21 +1,42 @@
 # DONIX C-WALK 📼
 
-レトロなカセットウォークマンを再現したAndroid音楽プレイヤー。
+レトロなカセットプレイヤーを再現したAndroid音楽プレイヤー。
 
 ## 📥 Download
 
 [![Download APK](https://img.shields.io/badge/Download-Android_APK-brightgreen?style=for-the-badge&logo=android)](https://github.com/884poki-beep/DONIX-C-WALK/releases/latest/download/app-release.apk)
 
-インストール方法
+[リリース一覧](https://github.com/884poki-beep/DONIX-C-WALK/releases)
 
-1. 「Download Android APK」ボタンを押します。
-2. Releasesページの「Assets」を開きます。
-3. APKファイルをダウンロードします。
-4. Androidスマートフォンにインストールします。
+## スクリーンショット
 
-Version: 1.0.19
+<p align="center">
+<img src="images/1000157847.png" width="30%" alt="カセット再生画面">
+<img src="images/1000157849.png" width="30%" alt="カセット開閉画面">
+<img src="images/1000157851.png" width="30%" alt="本体カラー変更">
+</p>
 
+## 主な特徴
 
+- レトロなカセットプレイヤーの操作感
+- カセットの開閉演出と回転するリール
+- アルバムジャケットの表示
+- 本体カラー変更（6色）
+- 前後の曲への移動、10秒送り・戻し
+- バックグラウンド再生対応（端末や省電力設定によって停止する場合があります）
+
+## インストール方法
+
+1. Download Android APK ボタンを押します。
+2. app-release.apk をAndroid端末にインストールします。
+3. 既存ユーザーはアンインストールせず上書き更新してください。
+
+Android 8.0以上対応。
+
+Developed by **dongurikobo**
+
+<details>
+<summary>開発者向け情報（旧版のビルド手順・注意事項）</summary>
 
 # DONIX C-WALK (Android) v1.0.0
 
@@ -36,3 +57,6 @@ This project wraps `app/src/main/assets/index.html` (DONIX C-WALK HTML v15.3) in
 - Test local MP3 file selection, audio playback, image art, and Apple Music/Spotify external links on real Android hardware.
 - `INTERNET` permission is used only for opening online links. The player HTML and images are bundled locally; music files are selected on the user's device.
 - Some mobile browsers' local file restrictions differ from Android WebView.
+
+
+</details>
